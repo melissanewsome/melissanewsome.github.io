@@ -47,7 +47,6 @@ nav{display:flex;gap:22px;font-size:16px;font-weight:500}
 .btn:hover{filter:brightness(1.15)}
 .pic{position:relative;align-self:end;height:clamp(360px,44vw,520px)}
 .pic svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.pic img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:88%;aspect-ratio:4/5;max-width:86%;object-fit:cover;object-position:48% 50%;border-radius:999px 999px 0 0}
 @media(max-width:700px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .txt{padding-bottom:22px}.pic{height:340px}}
 </style>
 <section class="hero" id="top"><div class="in">
@@ -59,12 +58,13 @@ nav{display:flex;gap:22px;font-size:16px;font-weight:500}
 <a class="btn" href="#research">See my research</a>
 </div>
 <div class="pic">
-<svg viewBox="0 0 500 520" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<svg viewBox="0 0 500 520" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Melissa Newsome, smiling, in a light blue collared shirt">
+<defs><clipPath id="arch"><path d="M36 520V228a214 214 0 0 1 428 0V520Z"/></clipPath></defs>
 <path d="M-60 520V330a190 190 0 0 1 380 0V520Z" fill="var(--sand)"/>
 <path d="M190 520V300a185 185 0 0 1 370 0V520Z" fill="var(--rose)"/>
 <path d="M22 520V228a228 228 0 0 1 456 0V520Z" fill="var(--teal)"/>
+<image href="headshot.jpg" x="-3" y="14" width="506" height="506" clip-path="url(#arch)"/>
 </svg>
-<img src="headshot.jpg" alt="Melissa Newsome, smiling, in a light blue collared shirt" width="1000" height="1000">
 </div>
 </div></section>
 
