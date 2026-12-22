@@ -30,11 +30,11 @@ header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-
 header a{color:var(--head);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 header a:hover{text-decoration:underline}.me{font:600 19px Literata,Georgia,serif}
 nav{display:flex;gap:22px;font-size:16px;font-weight:500}
-@media(max-width:600px){.me{display:none}header .in{justify-content:center}nav{gap:0 14px;font-size:14px;flex-wrap:wrap;justify-content:center}nav a[href="#contact"]{display:none}}
+@media(max-width:600px){.me{display:none}header .in{justify-content:center;padding-inline:12px}nav{gap:0 min(10px,2.2vw);font-size:min(14px,3.35vw);justify-content:center}nav a[href="#contact"]{display:none}}
 </style>
 <header><div class="in">
 <a class="me" href="#top">Melissa Newsome</a>
-<nav aria-label="Main"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#talks">Talks</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#presentations">Presentations</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <style>
@@ -109,11 +109,6 @@ nav{display:flex;gap:22px;font-size:16px;font-weight:500}
 </ul></div></section>
 
 <style>
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,80px)}
-.two dl{margin:24px 0 0}.two dt{font-weight:600;margin-top:20px}.two dd{margin:3px 0 0;color:var(--soft);font-size:16px}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<style>
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
 .two dl,.two dd{margin:0}.two dt{font-weight:600}.two dd{margin-top:3px;color:var(--soft);font-size:16px}
 .phil{background:var(--rose)}.phil .lead{margin-top:18px}.phil .lead p,.about .story p{max-width:84ch}.phil .lead p+p,.about .story p+p{margin-top:14px}
@@ -141,7 +136,7 @@ nav{display:flex;gap:22px;font-size:16px;font-weight:500}
 .duo{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.trio{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="talks" id="talks"><div class="in">
+<section class="talks" id="presentations"><div class="in">
 <h2>Selected research presentations</h2>
 <h3>Invited panel</h3>
 <dl class="trio"><div class="wide"><dt>Leadership for a New Era and the Next Generation of Maternal and Child Health</dt><dd>Moderator and panelist, Martha May Eliot Forum, APHA Annual Meeting, San Antonio, 2026</dd></div></dl>
@@ -173,7 +168,7 @@ nav{display:flex;gap:22px;font-size:16px;font-weight:500}
 <h2>About</h2>
 <div class="story">
 <p>I am originally from rural North Florida, and much of my work focuses on families across the state. I studied biology and international affairs at Florida State University, then medical anthropology at Cambridge. That mix still guides my research, which pairs health data with close attention to people’s everyday lives. After Cambridge, I returned to Florida State to work on perinatal and pediatric behavioral health integration at the <a href="https://med.fsu.edu/behavioralhealthintegration/home">Center for Behavioral Health Integration</a> in the College of Medicine, including <a href="https://flbhimpact.org/">Florida BH IMPACT</a>.</p>
-<p>At USF, I evaluate statewide programs for families, including <a href="https://health.usf.edu/publichealth/research/chiles/miechv/overview">MIECHV home visiting</a>, <a href="https://health.usf.edu/publichealth/research/chiles/eccs/overview">Early Childhood Comprehensive Systems</a> and the <a href="https://health.usf.edu/publichealth/research/chiles/bdsp/overview">Birth Defects Surveillance Program</a>. I am also a research intern with the <a href="https://www.healthyfuturesfoundation.org/">Healthy Futures Foundation</a>.</p></div> Across these roles, my goal is the same: a more just health care system, with better outcomes for mothers and their children.</p>
+<p>At USF, I evaluate statewide programs for families, including <a href="https://health.usf.edu/publichealth/research/chiles/miechv/overview">MIECHV home visiting</a>, <a href="https://health.usf.edu/publichealth/research/chiles/eccs/overview">Early Childhood Comprehensive Systems</a> and the <a href="https://health.usf.edu/publichealth/research/chiles/bdsp/overview">Birth Defects Surveillance Program</a>. I am also a research intern with the <a href="https://www.healthyfuturesfoundation.org/">Healthy Futures Foundation</a>. Across these roles, my goal is the same: a more just health care system, with better outcomes for mothers and their children.</p>
 </div>
 <ol class="path">
 <li style="--c:var(--garnet)"><b>Florida State University</b><span>BS, Biological Science, 2017</span><span>BS, International Affairs, 2017</span><span>Magna cum laude</span><span>Phi Beta Kappa</span></li>
@@ -223,7 +218,7 @@ nav{display:flex;gap:22px;font-size:16px;font-weight:500}
 </div>
 </div></section>
 
-<style>footer{background:var(--green);color:#f5ede2;padding-block:36px}footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}footer b{font:600 20px Literata,Georgia,serif;color:#fff}.links{flex-wrap:wrap;gap:0 22px}.links a{color:#fff;display:inline-flex;align-items:center;min-height:44px}.links a:focus-visible{outline-color:#fff}</style>
+<style>footer{background:var(--green);color:#f5ede2;padding-block:36px}footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}footer b{font:600 20px Literata,Georgia,serif;color:#fff}.links{flex-wrap:wrap;gap:0 22px;justify-content:flex-start;font-size:15px}.links a{color:#fff;display:inline-flex;align-items:center;min-height:44px}.links a:focus-visible{outline-color:#fff}</style>
 <footer id="contact"><div class="in"><div><b>Melissa Newsome</b><p>College of Public Health, University of South Florida, Tampa</p></div><nav class="links" aria-label="Contact and profiles"><a href="mailto:mlnewsome@usf.edu">mlnewsome@usf.edu</a><a href="https://orcid.org/0000-0002-1094-2371">ORCID</a><a href="https://scholar.google.com/citations?user=Bd9zfGgAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/melissa-newsome-44576311a/">LinkedIn</a><a href="https://www.researchgate.net/profile/Melissa-Newsome-3">ResearchGate</a></nav></div></footer>
 </body>
 </html>
